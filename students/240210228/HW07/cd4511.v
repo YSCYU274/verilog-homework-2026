@@ -1,9 +1,6 @@
-`timescale 1ns/1ps
-// cd4511.v  BCD 码转七段数码管显示译码器
 module cd4511(A, B, C, D, a, b, c, d, e, f, g);
-	input A, B, C, D;		// A 为最低位，D 为最高位，组成 4 位 BCD 码
-	output reg a, b, c, d, e, f, g;	// 七段输出，高电平点亮对应段
-
+	input A, B, C, D;
+	output reg a, b, c, d, e, f, g;
 	always @(A or B or C or D)
 	begin
 		case ({D, C, B, A})
